@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff7ed; color: #431407; }
+main { max-width: 900px; margin: auto; padding: 16px; font-family: system-ui, sans-serif; }
+main.login { max-width: 420px; }
+header { display: flex; align-items: center; gap: 12px; }
+.logo { width: 56px; height: 56px; flex-shrink: 0; }
+h1 { color: #c2410c; font-size: clamp(1.5rem, 6vw, 2.5rem); margin: 0; flex: 1; }
+nav { display: flex; gap: 8px; margin-bottom: 12px; }
+button { padding: 12px; font: inherit; border: 1px solid #c2410c; border-radius: 8px; background: white; color: #c2410c; cursor: pointer; }
+nav button { flex: 1; }
+button.active, form button:not([type=button]) { background: #c2410c; color: white; }
+button.link { border: 0; background: none; text-decoration: underline; }
+form { display: grid; gap: 10px; max-width: 480px; }
+input, select { width: 100%; padding: 12px; font: inherit; border: 1px solid #fdba74; border-radius: 8px; }
+.msg { background: #fed7aa; padding: 10px; border-radius: 8px; }
+.card { background: white; border-left: 6px solid #f97316; border-radius: 8px; padding: 4px 16px 16px; margin: 10px 0; overflow-wrap: anywhere; }
+.card a { display: inline-block; margin-bottom: 10px; color: #c2410c; font-weight: 600; }
+.small { font-size: .85rem; opacity: .7; }
+.row { display: flex; gap: 8px; max-width: none; margin-bottom: 8px; }
+.row input { flex: 1; min-width: 0; } .row select { width: auto; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; text-align: center; font-size: .85rem; }
+.stats div { background: #c2410c; color: white; border-radius: 8px; padding: 10px 4px; }
+.stats b { display: block; font-size: 1.8rem; }
+.map { height: 60vh; border-radius: 8px; isolation: isolate; }
+.tag { font-size: .75rem; padding: 2px 8px; border-radius: 99px; background: #fee2e2; vertical-align: middle; }
+.tag.Veg { background: #dcfce7; }
+.code { font-size: 1.5rem; letter-spacing: 4px; }
+.check { display: flex; gap: 8px; align-items: center; } .check input { width: auto; }
